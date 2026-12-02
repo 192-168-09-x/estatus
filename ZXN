@@ -16,5 +16,6 @@
       "applies_to": ">=1.0.0 <1.1.0",
       "dismissible": true
     }
-  ]
+  ],
+  "lease": "PL1.eyJhcHAiOiJwYWNzbWFuIiwiaG91cnMiOjAuMSwiaWF0IjoxNzk2MjExOTM0LCJraWQiOiJrMiIsIm1zZyI6IiIsInYiOjF9.JNndKbm2M8y-PL5UkmR9bxewSEY9ig-J3UZVXEe6oTrTcZ_kfkZKNVjDNuUkGA7yK12cSW4pCjBg41pvvDeTAA",
 }
